@@ -1,0 +1,1 @@
+![Diagrama espina de pescado]([![espina-de-pescado.png](https://i.postimg.cc/0yGdX2jx/espina-de-pescado.png)](https://postimg.cc/v4BVcy5S))
